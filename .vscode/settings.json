@@ -1,0 +1,91 @@
+{
+  // ==========================================
+  // 1. CẤU HÌNH CONDA ENVIRONMENT: ai-receptionist
+  // ==========================================
+  "python.defaultInterpreterPath": "C:\\Users\\Dat Nguyen\\miniconda3\\envs\\ai-receptionist\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+
+  // Tự động kích hoạt conda ai-receptionist khi mở Terminal mới trong VS Code
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "conda activate ai-receptionist"
+      ]
+    }
+  },
+
+  // ==========================================
+  // 2. TỰ ĐỘNG XUỐNG DÒNG (WORD WRAP) & CĂN LỀ
+  // ==========================================
+  "editor.wordWrap": "on",
+  "editor.wordWrapColumn": 88,
+  "editor.wrappingIndent": "indent",
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": true,
+
+  // ==========================================
+  // 3. TỰ ĐỘNG FORMAT KHI LƯU (FORMAT ON SAVE)
+  // ==========================================
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+  "editor.formatOnType": false,
+
+  // ==========================================
+  // 4. TỰ ĐỘNG BỎ DÒNG TRỐNG THỪA & KÝ TỰ DƯ THỪA
+  // ==========================================
+  "files.trimTrailingWhitespace": true, // Tự động xóa khoảng trắng thừa ở cuối dòng
+  "files.insertFinalNewline": true, // Tự động đảm bảo có dòng trống duy nhất ở cuối file
+  "files.trimFinalNewlines": true, // Tự động xóa các dòng trống thừa thãi ở cuối file
+
+  // ==========================================
+  // 5. TỰ ĐỘNG SORT IMPORTS KHI LƯU
+  // ==========================================
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
+  },
+
+  // ==========================================
+  // 6. CẤU HÌNH ĐỊNH DẠNG RIÊNG CHO PYTHON
+  // ==========================================
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff", // Ưu tiên Ruff (cực nhanh, chuẩn PEP 8)
+    "editor.tabSize": 4,
+    "editor.wordWrap": "on",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit",
+      "source.fixAll": "explicit"
+    }
+  },
+
+  // ==========================================
+  // 7. CẤU HÌNH CHO JUPYTER NOTEBOOK (.ipynb)
+  // ==========================================
+  "notebook.formatOnSave.enabled": true,
+  "notebook.codeActionsOnSave": {
+    "notebook.source.organizeImports": "explicit"
+  },
+
+  // ==========================================
+  // 8. CẤU HÌNH CHO JSON, YAML, MARKDOWN
+  // ==========================================
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.tabSize": 2
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.tabSize": 2
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.wordWrapColumn": 88,
+    "files.trimTrailingWhitespace": false
+  }
+}

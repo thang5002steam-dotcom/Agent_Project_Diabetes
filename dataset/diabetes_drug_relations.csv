@@ -1,0 +1,107 @@
+relation,display_relation,x_index,x_id,x_type,x_name,x_source,y_index,y_id,y_type,y_name,y_source
+indication,indication,14435,DB09564,drug,Insulin degludec,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15332,DB01309,drug,Insulin glulisine,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14329,DB01307,drug,Insulin detemir,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15331,DB01306,drug,Insulin aspart,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14813,DB00197,drug,Troglitazone,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14813,DB00197,drug,Troglitazone,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14166,DB00414,drug,Acetohexamide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14166,DB00414,drug,Acetohexamide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14603,DB00672,drug,Chlorpropamide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14603,DB00672,drug,Chlorpropamide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15770,DB00222,drug,Glimepiride,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15770,DB00222,drug,Glimepiride,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,17950,DB09045,drug,Dulaglutide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,17950,DB09045,drug,Dulaglutide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20513,DB12412,drug,Gemigliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20513,DB12412,drug,Gemigliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14475,DB13928,drug,Semaglutide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14475,DB13928,drug,Semaglutide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20514,DB11824,drug,Tofogliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20514,DB11824,drug,Tofogliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20515,DB12214,drug,Luseogliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20515,DB12214,drug,Luseogliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20516,DB15323,drug,Trelagliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20516,DB15323,drug,Trelagliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15847,DB09038,drug,Empagliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15847,DB09038,drug,Empagliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15198,DB06203,drug,Alogliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15198,DB06203,drug,Alogliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14551,DB08907,drug,Canagliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14551,DB08907,drug,Canagliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,17833,DB04878,drug,Voglibose,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,17833,DB04878,drug,Voglibose,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,17949,DB09043,drug,Albiglutide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,17949,DB09043,drug,Albiglutide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20517,DB11698,drug,Ipragliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20517,DB11698,drug,Ipragliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20518,DB11950,drug,Teneligliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20518,DB11950,drug,Teneligliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20519,DB12417,drug,Anagliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20519,DB12417,drug,Anagliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15753,DB00491,drug,Miglitol,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15753,DB00491,drug,Miglitol,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20278,DB04830,drug,Buformin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20278,DB04830,drug,Buformin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15598,DB08882,drug,Linagliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15598,DB08882,drug,Linagliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,16588,DB00331,drug,Metformin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,16588,DB00331,drug,Metformin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14304,DB01124,drug,Tolbutamide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14304,DB01124,drug,Tolbutamide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15373,DB09198,drug,Lobeglitazone,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15373,DB09198,drug,Lobeglitazone,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,17832,DB00284,drug,Acarbose,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,17832,DB00284,drug,Acarbose,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15501,DB01261,drug,Sitagliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15501,DB01261,drug,Sitagliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15201,DB06292,drug,Dapagliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15201,DB06292,drug,Dapagliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15013,DB06335,drug,Saxagliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15013,DB06335,drug,Saxagliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15801,DB13406,drug,Carbutamide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15801,DB13406,drug,Carbutamide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15784,DB01251,drug,Gliquidone,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15784,DB01251,drug,Gliquidone,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,17951,DB09265,drug,Lixisenatide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,17951,DB09265,drug,Lixisenatide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14293,DB01067,drug,Glipizide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14293,DB01067,drug,Glipizide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,17903,DB04876,drug,Vildagliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,17903,DB04876,drug,Vildagliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15796,DB08962,drug,Glibornuride,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15796,DB08962,drug,Glibornuride,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15785,DB01289,drug,Glisoxepide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15785,DB01289,drug,Glisoxepide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14303,DB01120,drug,Gliclazide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14303,DB01120,drug,Gliclazide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14385,DB06655,drug,Liraglutide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14385,DB06655,drug,Liraglutide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15283,DB00047,drug,Insulin glargine,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15283,DB00047,drug,Insulin glargine,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15878,DB01252,drug,Mitiglinide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15878,DB01252,drug,Mitiglinide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14259,DB00912,drug,Repaglinide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14259,DB00912,drug,Repaglinide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15282,DB00046,drug,Insulin lispro,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15282,DB00046,drug,Insulin lispro,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20520,DB11992,drug,Omarigliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20520,DB11992,drug,Omarigliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,20521,DB12625,drug,Evogliptin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,20521,DB12625,drug,Evogliptin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14455,DB11827,drug,Ertugliflozin,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14455,DB11827,drug,Ertugliflozin,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15778,DB00839,drug,Tolazamide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,15778,DB00839,drug,Tolazamide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14306,DB01132,drug,Pioglitazone,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14306,DB01132,drug,Pioglitazone,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14799,DB00030,drug,Insulin human,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14799,DB00030,drug,Insulin human,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14222,DB00731,drug,Nateglinide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14222,DB00731,drug,Nateglinide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,14280,DB01016,drug,Glyburide,DrugBank,28208,5148,disease,type 2 diabetes mellitus,MONDO
+indication,indication,14280,DB01016,drug,Glyburide,DrugBank,33575,5015,disease,diabetes mellitus (disease),MONDO
+indication,indication,15283,DB00047,drug,Insulin glargine,DrugBank,28552,11123_12919_7454_5147_10861_10862_10863_10864_10950_11016_11033_11068_11167_11168_11302_11572_12422_12920_12921_12961_13078,disease,type 1 diabetes mellitus,MONDO_grouped
+indication,indication,15282,DB00046,drug,Insulin lispro,DrugBank,28552,11123_12919_7454_5147_10861_10862_10863_10864_10950_11016_11033_11068_11167_11168_11302_11572_12422_12920_12921_12961_13078,disease,type 1 diabetes mellitus,MONDO_grouped
+indication,indication,14799,DB00030,drug,Insulin human,DrugBank,28552,11123_12919_7454_5147_10861_10862_10863_10864_10950_11016_11033_11068_11167_11168_11302_11572_12422_12920_12921_12961_13078,disease,type 1 diabetes mellitus,MONDO_grouped
+indication,indication,20532,DB12713,drug,Sotagliflozin,DrugBank,28552,11123_12919_7454_5147_10861_10862_10863_10864_10950_11016_11033_11068_11167_11168_11302_11572_12422_12920_12921_12961_13078,disease,type 1 diabetes mellitus,MONDO_grouped

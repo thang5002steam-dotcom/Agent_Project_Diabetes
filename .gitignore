@@ -1,0 +1,6 @@
+.env
+.agents**
+.codex**
+.gemini**
+**__pycache__**
+**.adk**
