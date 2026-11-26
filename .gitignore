@@ -1,4 +1,5 @@
 .env
+.venv/
 .agents**
 .codex**
 .gemini**

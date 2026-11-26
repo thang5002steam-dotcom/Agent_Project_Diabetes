@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
+import re
 from typing import AsyncGenerator, Sequence
 
 import joblib
@@ -54,6 +55,18 @@ class RLRouter:
         vec = self._vectorizer.transform([f"{question} {context}".strip()])
         action_name = self._actions[int(self._q_model.predict(vec)[0].argmax())]
         action = RouterAction[action_name]
+        # A request about medication does not need the eight prediction inputs.
+        # The text model sometimes mistakes short Vietnamese drug questions for
+        # an incomplete prediction request, so correct that specific case.
+        normalized = question.casefold()
+        asks_about_medication = bool(
+            re.search(r"\b(thuốc|thuoc|drug|medication)\b", normalized)
+        )
+        asks_for_prediction = bool(
+            re.search(r"dự đoán|du doan|nguy cơ|nguy co|phân loại|phan loai", normalized)
+        )
+        if action == RouterAction.ASK_CLARIFY and asks_about_medication and not asks_for_prediction:
+            action = RouterAction.LOOKUP_MEDICATION
         agents = list(ACTION_AGENT_MAP[action])
         mode = (
             "clarify"
